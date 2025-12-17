@@ -1,0 +1,17 @@
+/* Cart Panel Styles */
+.cart-panel {
+    background-color: white;
+}
+
+.cart-items::-webkit-scrollbar {
+    width: 6px;
+}
+
+.cart-items::-webkit-scrollbar-thumb {
+    background-color: rgba(0, 0, 0, 0.1);
+    border-radius: 3px;
+}
+
+.cart-header {
+    background-color: #f8f9fa;
+}

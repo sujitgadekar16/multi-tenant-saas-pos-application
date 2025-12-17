@@ -1,0 +1,129 @@
+/* Main container full screen adjustments */
+.pos-screen {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    background-color: var(--bs-body-bg);
+    color: var(--bs-body-color);
+}
+
+.pos-container {
+    flex: 1;
+    overflow: hidden;
+    padding: 0 !important;
+}
+
+.pos-left-panel {
+    border-right: 1px solid var(--bs-border-color);
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.pos-right-panel {
+    background-color: var(--bs-body-bg);
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    border-left: 1px solid var(--bs-border-color);
+}
+
+/* React Select Dark Mode Styling */
+[data-bs-theme="dark"] .react-select__control {
+    background-color: var(--bs-body-bg);
+    border-color: var(--bs-border-color);
+    color: var(--bs-body-color);
+}
+
+[data-bs-theme="dark"] .react-select__menu {
+    background-color: var(--bs-body-bg);
+    border-color: var(--bs-border-color);
+    z-index: 9999;
+}
+
+[data-bs-theme="dark"] .react-select__option {
+    background-color: var(--bs-body-bg);
+    color: var(--bs-body-color);
+}
+
+[data-bs-theme="dark"] .react-select__option--is-focused {
+    background-color: var(--bs-secondary-bg);
+}
+
+[data-bs-theme="dark"] .react-select__single-value {
+    color: var(--bs-body-color);
+}
+
+[data-bs-theme="dark"] .react-select__input-container {
+    color: var(--bs-body-color);
+}
+
+/* Bill Modal Print Styles */
+@media print {
+    body * {
+        visibility: hidden;
+    }
+
+    .bill-modal,
+    .bill-modal * {
+        visibility: visible;
+    }
+
+    .bill-modal {
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 100%;
+        margin: 0;
+        padding: 0;
+        background: white;
+        color: black;
+    }
+
+    .modal-dialog {
+        max-width: 100%;
+        margin: 0;
+    }
+
+    .modal-content {
+        border: none;
+        box-shadow: none;
+    }
+
+    .d-print-none {
+        display: none !important;
+    }
+
+    .printable-area {
+        padding: 0 !important;
+    }
+}
+
+/* Mobile Drawer */
+@media (max-width: 991px) {
+    .pos-screen {
+        height: auto;
+        min-height: 100vh;
+        overflow-y: auto;
+    }
+
+    .pos-right-panel {
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        height: 80vh;
+        transform: translateY(110%);
+        transition: transform 0.3s ease-in-out;
+        border-radius: 20px 20px 0 0;
+        background-color: var(--bs-body-bg);
+        border: 1px solid var(--bs-border-color);
+        z-index: 1050;
+        box-shadow: 0 -5px 20px rgba(0, 0, 0, 0.2);
+    }
+
+    .pos-right-panel.open {
+        transform: translateY(0);
+    }
+}

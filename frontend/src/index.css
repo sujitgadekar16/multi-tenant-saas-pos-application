@@ -1,0 +1,240 @@
+/* ... existing ... */
+
+:root {
+  --primary-color: #4a90e2;
+  /* Default, overridden by JS */
+  --secondary-color: #f5f7fa;
+  --text-color: #2c3e50;
+  --font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-family);
+  background-color: var(--secondary-color);
+  color: var(--text-color);
+}
+
+/* Dark Mode Support */
+body.dark-mode {
+  background-color: #1a202c !important;
+  color: #f7fafc !important;
+}
+
+body.dark-mode .card {
+  background-color: #2d3748 !important;
+  color: #f7fafc !important;
+  border-color: #4a5568 !important;
+}
+
+body.dark-mode .navbar,
+body.dark-mode footer {
+  background-color: #2d3748 !important;
+  /* white usually, make it dark */
+  border-color: #4a5568 !important;
+}
+
+body.dark-mode .navbar-light .navbar-nav .nav-link {
+  color: #a0aec0;
+}
+
+body.dark-mode .navbar-light .navbar-nav .nav-link.active {
+  color: var(--primary-color) !important;
+}
+
+body.dark-mode .dropdown-menu {
+  background-color: #2d3748;
+  border-color: #4a5568;
+}
+
+body.dark-mode .dropdown-item {
+  color: #e2e8f0;
+}
+
+body.dark-mode .dropdown-item:hover {
+  background-color: #4a5568;
+}
+
+body.dark-mode .text-muted {
+  color: #a0aec0 !important;
+}
+
+body.dark-mode .text-dark {
+  color: #f7fafc !important;
+}
+
+body.dark-mode input.form-control {
+  background-color: #1a202c;
+  border-color: #4a5568;
+  color: white !important;
+}
+
+body.dark-mode input.form-control:focus {
+  background-color: #1a202c;
+  color: white !important;
+}
+
+body.dark-mode input.form-control:disabled,
+body.dark-mode input.form-control[readonly] {
+  background-color: #2d3748;
+  border-color: #4a5568;
+  color: #e2e8f0 !important;
+  opacity: 1;
+}
+
+body.dark-mode textarea.form-control {
+  background-color: #1a202c;
+  border-color: #4a5568;
+  color: white !important;
+}
+
+body.dark-mode textarea.form-control:disabled,
+body.dark-mode textarea.form-control[readonly] {
+  background-color: #2d3748;
+  border-color: #4a5568;
+  color: #e2e8f0 !important;
+  opacity: 1;
+}
+
+/* Headings use brand color for visibility and consistency */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  color: var(--primary-color) !important;
+  font-weight: 600;
+}
+
+/* Dark mode specific adjustments */
+body.dark-mode .table {
+  color: #e2e8f0;
+}
+
+body.dark-mode .table thead th {
+  color: #f7fafc;
+  border-color: #4a5568;
+}
+
+body.dark-mode .table td {
+  border-color: #4a5568;
+}
+
+body.dark-mode .form-label,
+body.dark-mode label {
+  color: #e2e8f0 !important;
+}
+
+body.dark-mode .form-select,
+body.dark-mode select.form-select,
+body.dark-mode select {
+  background-color: #1a202c !important;
+  border-color: #4a5568 !important;
+  color: white !important;
+}
+
+body.dark-mode .form-select:focus,
+body.dark-mode select.form-select:focus,
+body.dark-mode select:focus {
+  background-color: #1a202c !important;
+  color: white !important;
+  border-color: #667eea !important;
+}
+
+body.dark-mode .form-select option,
+body.dark-mode select option {
+  background-color: #1a202c;
+  color: white;
+}
+
+body.dark-mode .form-select:disabled,
+body.dark-mode .form-select[readonly] {
+  background-color: #2d3748 !important;
+  border-color: #4a5568 !important;
+  color: #e2e8f0 !important;
+  opacity: 1;
+}
+
+/* Dynamic Button Styling */
+.btn-primary {
+  background-color: var(--primary-color) !important;
+  border-color: var(--primary-color) !important;
+  color: #fff;
+}
+
+.btn-primary:hover,
+.btn-primary:active,
+.btn-primary:focus {
+  filter: brightness(90%);
+  /* Simple darken effect */
+  background-color: var(--primary-color) !important;
+  border-color: var(--primary-color) !important;
+}
+
+.text-primary {
+  color: var(--primary-color) !important;
+  fill: var(--primary-color) !important;
+}
+
+.bg-primary {
+  background-color: var(--primary-color) !important;
+}
+
+.btn-outline-primary {
+  color: var(--primary-color);
+  border-color: var(--primary-color);
+}
+
+.btn-outline-primary:hover {
+  background-color: var(--primary-color);
+  color: #fff;
+}
+
+/* Nav Active State */
+.navbar-nav .nav-link {
+  position: relative;
+  transition: color 0.2s;
+}
+
+.navbar-nav .nav-link.active {
+  color: var(--primary-color) !important;
+  font-weight: 700 !important;
+}
+
+.navbar-nav .nav-link.active::after {
+  content: '';
+  position: absolute;
+  bottom: 0px;
+  /* Adjust based on navbar height/padding */
+  left: 10px;
+  right: 10px;
+  height: 3px;
+  background-color: var(--primary-color);
+  border-radius: 2px 2px 0 0;
+}
+
+/* Cards */
+.card {
+  border-radius: 12px;
+  border: none;
+  transition: transform 0.2s ease-in-out, box-shadow 0.2s ease;
+}
+
+/* ... scrollbars ... */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e0;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #a0aec0;
+}

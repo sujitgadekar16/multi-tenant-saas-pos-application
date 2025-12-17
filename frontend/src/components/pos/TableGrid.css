@@ -1,0 +1,28 @@
+/* Table Grid Styles */
+.table-card {
+    transition: all 0.2s ease;
+    border: 2px solid #ced4da !important;
+}
+
+body.dark-mode .table-card {
+    border-color: #718096 !important;
+}
+
+.table-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.table-card.selected {
+    border: 2px solid var(--bs-primary) !important;
+    background-color: rgba(var(--bs-primary-rgb), 0.2) !important;
+    box-shadow: 0 0 0 4px rgba(var(--bs-primary-rgb), 0.1);
+}
+
+.table-card.free .table-icon {
+    color: var(--bs-success);
+}
+
+.table-card.occupied .table-icon {
+    color: var(--bs-danger);
+}

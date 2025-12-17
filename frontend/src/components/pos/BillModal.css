@@ -1,0 +1,38 @@
+/* Bill Modal Styles */
+@media print {
+    body * {
+        visibility: hidden;
+    }
+
+    .bill-modal,
+    .bill-modal * {
+        visibility: visible;
+    }
+
+    .bill-modal {
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 100%;
+        margin: 0;
+        padding: 0;
+    }
+
+    .modal-dialog {
+        max-width: 100%;
+        margin: 0;
+    }
+
+    .modal-content {
+        border: none;
+        box-shadow: none;
+    }
+
+    .d-print-none {
+        display: none !important;
+    }
+
+    .printable-area {
+        padding: 0 !important;
+    }
+}

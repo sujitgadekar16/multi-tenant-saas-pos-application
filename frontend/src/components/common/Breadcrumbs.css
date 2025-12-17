@@ -1,0 +1,60 @@
+.stylish-breadcrumb {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    padding: 12px 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.stylish-breadcrumb .breadcrumb-item {
+    color: rgba(255, 255, 255, 0.9) !important;
+    font-weight: 500;
+}
+
+.stylish-breadcrumb .breadcrumb-item a {
+    color: #ffffff !important;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.stylish-breadcrumb .breadcrumb-item a:hover {
+    color: #ffd700 !important;
+    text-shadow: 0 0 8px rgba(255, 215, 0, 0.5);
+}
+
+.stylish-breadcrumb .breadcrumb-item.active {
+    color: #ffffff !important;
+    font-weight: 600;
+}
+
+.stylish-breadcrumb .breadcrumb-item+.breadcrumb-item::before {
+    content: "›";
+    color: rgba(255, 255, 255, 0.7) !important;
+    font-size: 1.2em;
+    padding: 0 8px;
+}
+
+/* Dark theme support */
+[data-bs-theme="dark"] .stylish-breadcrumb {
+    background: linear-gradient(135deg, #4a5568 0%, #2d3748 100%);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+}
+
+[data-bs-theme="dark"] .stylish-breadcrumb .breadcrumb-item {
+    color: rgba(255, 255, 255, 0.95) !important;
+}
+
+[data-bs-theme="dark"] .stylish-breadcrumb .breadcrumb-item a {
+    color: #ffffff !important;
+}
+
+[data-bs-theme="dark"] .stylish-breadcrumb .breadcrumb-item a:hover {
+    color: #fbbf24 !important;
+}
+
+[data-bs-theme="dark"] .stylish-breadcrumb .breadcrumb-item.active {
+    color: #ffffff !important;
+}
+
+[data-bs-theme="dark"] .stylish-breadcrumb .breadcrumb-item+.breadcrumb-item::before {
+    color: rgba(255, 255, 255, 0.8) !important;
+}
